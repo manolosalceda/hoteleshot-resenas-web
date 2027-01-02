@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "generado_en": "2027-01-02T17:32:51+00:00",
+  "vence_en": "2027-01-09T17:32:51+00:00",
+  "fuente": "Rese\u00f1as de Google",
+  "hoteles": [
+    {
+      "slug": "hot-elite",
+      "hotel": "Hotel Hot Elite",
+      "place_id": "ChIJzwNqbp750YUR8a83eFVsmyw",
+      "url_google": "https://maps.google.com/maps?cid=3214281873403916273",
+      "calificacion_promedio": 4.8,
+      "total_resenas": 1420,
+      "resenas_completas": true,
+      "resenas": [
+        {
+          "autor": "Berenice S.",
+          "calificacion": 5,
+          "texto": "Est\u00e1n excelentes las instalaciones solo desear\u00eda m\u00e1s grande el jacuzzi",
+          "fecha": "2026-12-27"
+        },
+        {
+          "autor": "Chapulin L.",
+          "calificacion": 5,
+          "texto": "Elemento lugar para hacer el \ud83d\udc7b\ud83d\udc7b",
+          "fecha": "2026-12-27"
+        },
+        {
+          "autor": "Ana L.",
+          "calificacion": 5,
+          "texto": "Exlente hotel para ir con tu pareja .muy trankilo el sky bar con una muy buena vista 10 de 10",
+          "fecha": "2026-12-26"
+        },
+        {
+          "autor": "Fabiola R.",
+          "calificacion": 5,
+          "texto": "El mejor servicio",
+          "fecha": "2026-12-26"
+        },
+        {
+          "autor": "Annii L.",
+          "calificacion": 5,
+          "texto": "Exlente lugar muy privado todo muy limpio el     sky bar muy padre y trankilo  el personal excelente . Muy limpio todo me encant\u00f3 volver\u00eda a ir \u263a\ufe0f",
+          "fecha": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "slug": "hot-insurgentes",
+      "hotel": "Hotel HOT Insurgentes",
+      "place_id": "ChIJn-Sx46H50YURJVuO12oqJIc",
+      "url_google": "https://maps.google.com/maps?cid=9737954932653185829",
+      "calificacion_promedio": 4.4,
+      "total_resenas": 3356,
+      "resenas_completas": true,
+      "resenas": [
+        {
+          "autor": "Conde C.",
+          "calificacion": 5,
+          "texto": "Exelente servicio",
+          "fecha": "2027-01-01"
+        },
+        {
+          "autor": "Alejandro F.",
+          "calificacion": 5,
+          "texto": "Muy recomendable",
+          "fecha": "2026-12-20"
+        },
+        {
+          "autor": "Sergio B.",
+          "calificacion": 5,
+          "texto": "Gran lugar, excelente",
+          "fecha": "2026-12-20"
+        },
+        {
+          "autor": "Erik S.",
+          "calificacion": 5,
+          "texto": "Buen lugar",
+          "fecha": "2026-12-13"
+        },
+        {
+          "autor": "Arath E.",
+          "calificacion": 5,
+          "texto": "Lugar limpio",
+          "fecha": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "slug": "hot-la-villa",
+      "hotel": "Hotel HOT La Villa",
+      "place_id": "ChIJFbXDVZ750YUR5aysvlpZG4I",
+      "url_google": "https://maps.google.com/maps?cid=9375185295582735589",
+      "calificacion_promedio": 4.5,
+      "total_resenas": 3494,
+      "resenas_completas": true,
+      "resenas": [
+        {
+          "autor": "Sergio M.",
+          "calificacion": 5,
+          "texto": "Bastante limpio y buen trato.",
+          "fecha": "2026-12-31"
+        },
+        {
+          "autor": "Martin C.",
+          "calificacion": 5,
+          "texto": "Buen lugar",
+          "fecha": "2026-12-31"
+        },
+        {
+          "autor": "Dylan V.",
+          "calificacion": 5,
+          "texto": "Me gusta, agradable lugar psra pasar con tu pareja.",
+          "fecha": "2026-12-27"
+        },
+        {
+          "autor": "Palma A.",
+          "calificacion": 5,
+          "texto": "Excelente lugar, volver\u00e9 otra vez",
+          "fecha": "2026-12-24"
+        },
+        {
+          "autor": "Rodrigo H.",
+          "calificacion": 5,
+          "texto": "Todo limpio y buenas pantallas, agua caliente.",
+          "fecha": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "slug": "hot-narvarte",
+      "hotel": "Hotel HOT Narvarte",
+      "place_id": "ChIJ9WvsCuL-0YURXHBNL2Hcg68",
+      "url_google": "https://maps.google.com/maps?cid=12647194488550027356",
+      "calificacion_promedio": 4.6,
+      "total_resenas": 2607,
+      "resenas_completas": true,
+      "resenas": [
+        {
+          "autor": "Dilan L.",
+          "calificacion": 5,
+          "texto": "Buen servicio",
+          "fecha": "2026-12-31"
+        },
+        {
+          "autor": "Alejandro A.",
+          "calificacion": 5,
+          "texto": "Laura es la mejor en atenci\u00f3n al cliente",
+          "fecha": "2026-12-29"
+        },
+        {
+          "autor": "mariana E.",
+          "calificacion": 5,
+          "texto": ":(",
+          "fecha": "2026-12-29"
+        },
+        {
+          "autor": "Mau R.",
+          "calificacion": 5,
+          "texto": "Esta bastante limpio y buen lugar",
+          "fecha": "2026-12-20"
+        },
+        {
+          "autor": "Lee E.",
+          "calificacion": 5,
+          "texto": "Excelente servicio y limpieza",
+          "fecha": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "slug": "hot-nayarit",
+      "hotel": "Hotel HOT Nayarit",
+      "place_id": "ChIJpUH5KT750YURbDKFlstxo0Y",
+      "url_google": "https://maps.google.com/maps?cid=5090037123076403820",
+      "calificacion_promedio": 4.5,
+      "total_resenas": 1504,
+      "resenas_completas": true,
+      "resenas": [
+        {
+          "autor": "Erick A.",
+          "calificacion": 5,
+          "texto": "Excelente lugar, \u00edntimo!!!",
+          "fecha": "2026-12-31"
+        },
+        {
+          "autor": "karla Z.",
+          "calificacion": 5,
+          "texto": "Todo muy bien",
+          "fecha": "2026-12-20"
+        },
+        {
+          "autor": "Martina R.",
+          "calificacion": 5,
+          "texto": "Me encanta este lugar",
+          "fecha": "2026-12-10"
+        },
+        {
+          "autor": "Erik C.",
+          "calificacion": 5,
+          "texto": "Buen lugar, buena ubicaci\u00f3n\nExcelente servicio, entren a la app para reservar, me ayud\u00f3 me ayud\u00f3 uno de los recepcionistas a ingresar a la app",
+          "fecha": "2026-11-30"
+        },
+        {
+          "autor": "Silvia P.",
+          "calificacion": 5,
+          "texto": "Habitaci\u00f3nes.comodas limpias y tiene estacionamiento eso me gusto",
+          "fecha": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "slug": "hot-vallejo",
+      "hotel": "Hotel HOT Vallejo",
+      "place_id": "ChIJC_yANv740YURKXjaf7MywUM",
+      "url_google": "https://maps.google.com/maps?cid=4882239217571887145",
+      "calificacion_promedio": 4.3,
+      "total_resenas": 1394,
+      "resenas_completas": true,
+      "resenas": [
+        {
+          "autor": "Angel A.",
+          "calificacion": 5,
+          "texto": "La recepcionista de la noche muy amable exelente servicio,eh ido en la ma\u00f1ana tarde y cambia el personal el de la noche est\u00e1n atentos!",
+          "fecha": "2026-12-28"
+        },
+        {
+          "autor": "Klaudia L.",
+          "calificacion": 5,
+          "texto": "Excelente servicio del Carlos",
+          "fecha": "2026-10-01"
+        },
+        {
+          "autor": "Yisuss 5.",
+          "calificacion": 5,
+          "texto": "Muy bien muy limpio, privado, si pusieran chanclas o un tapete para no resbalar ser\u00eda ideal",
+          "fecha": "2026-09-25"
+        },
+        {
+          "autor": "TREJO G.",
+          "calificacion": 5,
+          "texto": "Muy buen lugar!",
+          "fecha": "2026-09-22"
+        },
+        {
+          "autor": "Gabriel 0.",
+          "calificacion": 5,
+          "texto": "Toso bien",
+          "fecha": "2026-09-19"
+        }
+      ]
+    },
+    {
+      "slug": "plaza-belices",
+      "hotel": "Hotel HOT Plaza Belices",
+      "place_id": "ChIJHUMfYOcc0oURO7Bi0Nlhj-A",
+      "url_google": "https://maps.google.com/maps?cid=16181259574297407547",
+      "calificacion_promedio": 4.4,
+      "total_resenas": 1772,
+      "resenas_completas": true,
+      "resenas": [
+        {
+          "autor": "Arturo T.",
+          "calificacion": 5,
+          "texto": "Hola quisiera saber si piden INE a todas las personas que se hospedaran?",
+          "fecha": "2026-12-30"
+        },
+        {
+          "autor": "Gael B.",
+          "calificacion": 5,
+          "texto": "Una experiencia \u00fanica, la verdad muy bien atendidos, 10/10",
+          "fecha": "2026-12-17"
+        },
+        {
+          "autor": "Joselin",
+          "calificacion": 5,
+          "texto": "Est\u00e1 incre\u00edble para ir en pareja o con amigos a enfiestar y tiene una gran variedad de bebidas.\nGracias por las atenciones de la recepcionista y discreci\u00f3n durante mi estancia",
+          "fecha": "2026-12-09"
+        },
+        {
+          "autor": "Ximena",
+          "calificacion": 5,
+          "texto": "El lugar es muy lindo y la atenci\u00f3n del personal es excelente, las habitaciones con jacuzzi son muy amplias, sin duda volver\u00e9 a ir \ud83d\ude0d",
+          "fecha": "2026-12-09"
+        },
+        {
+          "autor": "YAIR B.",
+          "calificacion": 5,
+          "texto": "lindo hotel, mas lujoso de lo que vale y buen trato de todos, en especial de la recepcionista Alejandra, siempre atenta y amable ademas de hermosa.",
+          "fecha": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "slug": "plaza-camarones",
+      "hotel": "Hotel HOT Plaza Camarones",
+      "place_id": "ChIJRRkbRI740YURnZYXk5rU94E",
+      "url_google": "https://maps.google.com/maps?cid=9365187710498084509",
+      "calificacion_promedio": 4.6,
+      "total_resenas": 2516,
+      "resenas_completas": true,
+      "resenas": [
+        {
+          "autor": "Boyo M.",
+          "calificacion": 5,
+          "texto": "Todo bien",
+          "fecha": "2026-12-26"
+        },
+        {
+          "autor": "Francisco C.",
+          "calificacion": 5,
+          "texto": "Excelente servicio",
+          "fecha": "2026-12-24"
+        },
+        {
+          "autor": "Binky M.",
+          "calificacion": 5,
+          "texto": "Buen servicio",
+          "fecha": "2026-12-22"
+        },
+        {
+          "autor": "Angela M.",
+          "calificacion": 5,
+          "texto": "Excelente",
+          "fecha": "2026-12-22"
+        },
+        {
+          "autor": "Robert M.",
+          "calificacion": 5,
+          "texto": "Excelente servicio",
+          "fecha": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "slug": "plaza-del-rey",
+      "hotel": "Hotel HOT Plaza Del Rey",
+      "place_id": "ChIJMWQ5tnj40YUR8hiCruOsjj4",
+      "url_google": "https://maps.google.com/maps?cid=4507730370929760498",
+      "calificacion_promedio": 4.5,
+      "total_resenas": 3142,
+      "resenas_completas": true,
+      "resenas": [
+        {
+          "autor": "Denway",
+          "calificacion": 5,
+          "texto": "Excelente estancia",
+          "fecha": "2027-01-01"
+        },
+        {
+          "autor": "Rocio A.",
+          "calificacion": 5,
+          "texto": "Excelente servicio. Todo limpio y servicio de bar muy bien",
+          "fecha": "2027-01-01"
+        },
+        {
+          "autor": "Luan E.",
+          "calificacion": 5,
+          "texto": "Un lugar muy limpio, muy c\u00f3modo y muy ameno",
+          "fecha": "2027-01-01"
+        },
+        {
+          "autor": "Soledad G.",
+          "calificacion": 5,
+          "texto": "Todo bien, me parece excelente que la privacidad para ambas partes sea lo primero",
+          "fecha": "2026-12-31"
+        },
+        {
+          "autor": "Sharon M.",
+          "calificacion": 5,
+          "texto": "Excelente el trato con el chico que me atendi\u00f3, as\u00ed mismo, el room service est\u00e1 s\u00faper recomendable",
+          "fecha": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}
